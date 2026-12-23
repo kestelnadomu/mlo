@@ -1,0 +1,22 @@
+[project]
+name = "mlo"
+version = "0.1.0"
+description = "Modular latent operation: read a structured state from a latent, transform it, render it back"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "numpy>=2.0",
+    "pandas>=2.0",
+    "scipy>=1.11",
+    "torch>=2.2",
+]
+
+[dependency-groups]
+dev = ["pytest>=7.0", "ruff>=0.1"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.ruff]
+line-length = 120
