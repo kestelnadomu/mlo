@@ -23,8 +23,16 @@ result = Pipeline(reader, operator, renderer)(z_test)   # result.z_prime, result
 ## Install
 
 ```bash
-uv add ../mlo        # or: pip install -e ../mlo
-uv run pytest -q     # from mlo/: tests on synthetic data
+pip install mlo-latent   # or: uv add mlo-latent
+```
+
+The package is published as `mlo-latent` (the name `mlo` is taken on PyPI) and imported as `mlo`. Requires Python ≥ 3.12.
+
+For development, from a clone:
+
+```bash
+uv sync              # or: pip install -e .
+uv run pytest -q     # tests on synthetic data
 ```
 
 ## Architecture
